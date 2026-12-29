@@ -1,7 +1,7 @@
 # daily-sec
 
-Short daily coding and security exercises.
+Latihan harian singkat seputar coding dan keamanan siber.
 
-| Day | Date | Challenge | Lang | Topic |
+| Hari | Tanggal | Latihan | Bahasa | Topik |
 | :-: | :--- | :--- | :---: | :--- |
-| 01 | 2026-12-29 | [Password Entropy Checker](./01-password-entropy) | Python | Password Security |
+| 01 | 2026-12-29 | [Cek Kekuatan Password](./01-password-entropy) | Python | Keamanan Password |

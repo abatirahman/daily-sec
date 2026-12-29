@@ -1,8 +1,8 @@
-# Day 01 — Password Entropy Checker
+# Cek Kekuatan Password
 
-A simple command-line tool that checks how strong a password is and estimates how long it would take to crack by brute force.
+Tool terminal sederhana untuk mengukur seberapa kuat sebuah password dan memperkirakan berapa lama waktu yang dibutuhkan untuk menebaknya dengan brute force.
 
-## Run
+## Cara Menjalankan
 
 ```bash
 python3 main.py
