@@ -1,7 +1,7 @@
 # daily-sec
 
-Daily 15–20 minute security & coding micro-challenges.
+Short daily coding and security exercises.
 
 | Day | Date | Challenge | Lang | Topic |
 | :-: | :--- | :--- | :---: | :--- |
-| 01 | 2026-12-29 | [Password Entropy Checker](./01-password-entropy) | Python | Auth / Cryptography |
+| 01 | 2026-12-29 | [Password Entropy Checker](./01-password-entropy) | Python | Password Security |
